@@ -1,6 +1,6 @@
 ---
 layout: article_1.njk
-title: bro. you gotta hop on the lesbian theatre girl reality breaking bleed system bro. trust me.
+title: bro. you gotta hop on the lesbian theatre girl bleed system bro. trust me.
 date: 2026-11-29T08:46:25+07:00
 tags:
   - post
