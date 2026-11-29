@@ -7,7 +7,7 @@ tags:
   - ttrpg
 permalink: /blog/TTRPGBlog11.html
 description: Casual review for the Yellow Curtain system, a mix of Revue Starlight and The King in Yellow onto a  yuri GM-less story game.
-preview_image: https://i.ibb.co.com/VcmC7PNJ/saijo-claudine-and-tendo-maya-shoujo-kageki-revue-starlight-drawn-by-semi-butai-433270771b25f57a9.jpg
+preview_image_big: https://i.ibb.co.com/VcmC7PNJ/saijo-claudine-and-tendo-maya-shoujo-kageki-revue-starlight-drawn-by-semi-butai-433270771b25f57a9.jpg
 ---
 Source of preview image is by [this lovely artist!](https://x.com/semi_butai/status/2120554874392002673)
 
