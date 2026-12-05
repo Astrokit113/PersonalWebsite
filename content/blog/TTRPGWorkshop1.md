@@ -6,7 +6,7 @@ tags:
   - post
   - ttrpg
 permalink: /blog/TTRPGWorkshop1.html
-description: Short workshop report!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+description: "Short workshop report!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!"
 preview_image_big: https://i.ibb.co.com/CKPMRH28/20261204-185352.jpg
 ---
  
