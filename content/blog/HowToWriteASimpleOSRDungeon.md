@@ -6,7 +6,7 @@ tags:
   - post
   - ttrpg
 permalink: /blog/HowToWriteASimpleOSRDungeon.html
-description: Do YOU want to write an OSR dungeon but don't know where to start??? Clearly you haven't read that much blogs. It's okay. I forgive you. Allow me to guide you with a beginner-friendly checklist!!!
+description: Do YOU want to write an OSR dungeon but don't know where to start??? Clearly you haven't read that many blogs. It's okay. I forgive you. Allow me to guide you with a beginner-friendly checklist!!!
 preview_image_big: https://i.ibb.co.com/QFLqf1yY/Animelike-Deliciousin-Dungeon-Laios-Marcille-Chilchuck-Senshi-Eating-Dinner-Together.jpg
 ---
 # Beginners 2 Beginners: How to write a simple OSR dungeon
@@ -35,7 +35,7 @@ A **pitch** is a 1 to 3 sentence **summary** that tells a GM or player what the 
 
 Almost every good adventure has some kind of mess already happening inside, and the chaos multiplies the second your party kicks the door open. Start by figuring out your situation, then compress it down into a spoiler free hook, and boom... that's your pitch. The pitch sets the tone for everyone, while the situation gives the GM the engine they need to actually run the place.
 
-Going back to gameable lore... when you write your Pitch and Situation, focus on stuff players can actually _touch_ or _argue_ with. Write what's happening **right now** in the present tense. Also, try to resist stuffing your pitch with "hype" words that sound dramatic on paper while giving zero concrete image (stuff like "unforgettable journey" or "epic danger"). Use adjectives, totally, just anchor them to specific things the players will actually bump into. Your adjectives should describe what's physically there so the vibes hit naturally. I wrote something [relevant](https://www.google.com/search?q=INSERT-LINK-HERE) about this before. The same goes for the party's job... describe the mess and leave the solution to the players. Trust them to figure out _how_ they want to deal with it.
+Going back to gameable lore... when you write your Pitch and Situation, focus on stuff players can actually _touch_ or _argue_ with. Write what's happening **right now** in the present tense. Also, try to resist stuffing your pitch with "hype" words that sound dramatic on paper while giving zero concrete image (stuff like "unforgettable journey" or "epic danger"). Use adjectives, totally, just anchor them to specific things the players will actually bump into. Your adjectives should describe what's physically there so the vibes hit naturally. I wrote something [relevant](https://redforroseline.nekoweb.org/blog/TTRPGBlog12) about this before. The same goes for the party's job... describe the mess and leave the solution to the players. Trust them to figure out _how_ they want to deal with it.
 
 If you want to write a classic dungeon crawl, go for it! Just keep the place unstable instead of sitting around frozen in time. Give it a fuse so there's actual urgency pushing the players forward, like a resource running out or a truce about to snap.
 
@@ -155,6 +155,8 @@ Basically stats... I don't know what to tell you more. Just ultra compact summar
 
 For a lightweight OSR dungeon, keep it to the bare essentials: **HP/Armor**, **Attack/Damage**, and **one memorable trait or weakness**. Even with tiny stats, remember monsters are living things that usually don't want to die. Slapping a five word behavior note on the end (_"Flees if outnumbered or burned"_ or _"Will trade the key for food"_) does way more for emergent play than any combat number ever will.
 
+---
+
 If you've made it this far, you're awesome and basically ready to write. My last piece of advice is to read way more dungeons and steal from them. Don't plagiarize obviously... treat your adventures like a Frankenstein monster and smash your favorite ideas together. Designing a dungeon is just like drawing or writing where you _do_ need good references as your baseline.
 
 ## Example: The Sunken Bell Foundry
@@ -235,53 +237,40 @@ Advance by 1 step whenever the party rests inside the foundry or sets off a majo
 
 ### Keyed Rooms
 
-**1. The Muddy Loading Yard** _(Empty room, telegraphs both factions)__Rotting wagon wheels stuck in ankle deep mud. The smell of wet iron and burnt sugar drifts out from the broken gate._
+**1. The Muddy Loading Yard** (Empty room, telegraphs both factions). Rotting wagon wheels sit stuck in ankle deep mud, smelling of wet iron and burnt sugar. **Chalk Marks** cover the warped double doors to Room 2. A **Dead Pack Mule** slumps near the east wall, while a **Rusted Floor Grate** hides under wet planks near the center.
 
-- **Chalk Marks** scratched onto the warped double doors leading to Room 2.
-  - Crude Tin Teeth warning signs showing a jagged bug and an arrow pointing down.
-- **Dead Pack Mule** slumped near the east wall with acid burns along its ribs and chewed saddlebags.
-  - A tin bottle cap sits in the mud beside a dropped iron crowbar.
-- **Rusted Floor Grate** half buried under wet planks near the center.
-  - Prying it open gives a clear 4 m drop down onto the dry ledge in Room 4.
+- _Chalk Marks: Crude Tin Teeth warning signs showing a jagged bug and an arrow pointing down._
+- _Dead Pack Mule: Acid burns run along its ribs with chewed saddlebags. A tin bottle cap sits in the mud beside a dropped iron crowbar._
+- _Rusted Floor Grate: Prying it open gives a clear 4 m drop down onto the dry ledge in Room 4._
 
-**2. The Upper Catwalk**_Wet iron grating 4 m above the pit. The air smells like cheap tobacco and lamp oil._
+**2. The Upper Catwalk.** Wet iron grating hangs 4 m above the pit, smelling like cheap tobacco and lamp oil. **Bram and two Tin Teeth scrappers** huddle behind stacked planks watching the stairs below. An **Iron Winch** sits bolted to the railing, and a **Keg of Lamp Oil** is wedged against the back wall.
 
-- **Bram and two Tin Teeth scrappers** (_4 HP, crowbar d6; nervous and quick to surrender if hurt_) huddled behind stacked planks, watching the stairs below.
-  - Bram keeps a brass key to Room 3 in his coat pocket. He'll trade it for help moving the bell.
-- **Iron Winch** bolted to the railing with a thick chain dropping down to the bell in Room 4.
-  - Pulling the rusted brake lever drops the bell straight into the pit, smashing anything under it and waking every beetle in Room 5.
-- **Keg of Lamp Oil** (_15 kg, wooden tap leaking slowly_) wedged against the wall.
+- _Bram and two Tin Teeth scrappers: 4 HP, crowbar d6. Nervous and quick to surrender if hurt. Bram keeps a brass key to Room 3 in his coat pocket and he'll trade it for help moving the bell._
+- _Iron Winch: Thick chain drops down to the bell in Room 4. Pulling the rusted brake lever drops the bell straight into the pit, smashing anything under it and waking every beetle in Room 5._
+- _Keg of Lamp Oil: 15 kg with a wooden tap leaking slowly onto the planks._
 
-**3. The Foreman Office**_Smells of mildew and wet paper. Rainwater drips through a cracked skylight onto a rusted metal desk._
+**3. The Foreman Office.** The air smells of mildew and wet paper as rainwater drips through a cracked skylight onto a rusted desk. **Lira** sits tied to a broken wooden chair in the middle of the floor. A **Locked Iron Filing Cabinet** is pushed hard against the south wall.
 
-- **Lira** (_4 HP, unarmed; sharp eyed and desperate to get out_) tied to a broken wooden chair with hemp rope.
-  - She's a rival scout caught by Bram yesterday. If freed, she points out the hidden tunnel behind the cabinet and shares that the beetles hate shrill whistles.
-- **Locked Iron Filing Cabinet** pushed hard against the south wall.
-  - The drawers only hold soggy payroll sheets, though sliding the cabinet aside uncovers a cramped beetle tunnel dropping down into Room 6.
+- _Lira: 4 HP, unarmed. Sharp eyed rival scout caught by Bram yesterday and desperate to get out. If freed, she points out the hidden tunnel behind the cabinet and shares that the beetles hate shrill whistles._
+- _Locked Iron Filing Cabinet: The drawers only hold soggy payroll sheets. Sliding the cabinet aside uncovers a cramped beetle tunnel dropping down into Room 6._
 
-**4. The Smelting Pit**_Ankle deep cold rainwater and loud dripping from the broken roof. Faint clicks echo up the stairs from Room 5._
+**4. The Smelting Pit.** Ankle deep cold rainwater pools under loud dripping from the broken roof, while faint clicks echo up the stairs from Room 5. An **Unfinished Bronze Bell** hangs 2 m off the floor from a frayed hoist rope. **Two Ash Beetles** scrape dead moss off the cold stone walls beneath a **Rusted Grate** set into the ceiling above the dry ledge.
 
-- **Unfinished Bronze Bell** (_120 kg, worth 400 silver intact or 150 silver cut into chunks_) hanging 2 m off the floor from a frayed hoist rope.
-  - Striking it sends a booming chime through the foundry, drawing every beetle straight to this room.
-- **Two Ash Beetles** (_6 HP, armor 1, bite d6 or acid spit d4; territorial, retreat if hit with fire_) scraping dead moss off the cold stone walls.
-- **Rusted Grate** set into the ceiling directly above the dry ledge, leading up to Room 1.
+- _Unfinished Bronze Bell: 120 kg, worth 400 silver intact or 150 silver cut into chunks. Striking it sends a booming chime through the foundry, drawing every beetle straight to this room._
+- _Two Ash Beetles: 6 HP, armor 1, bite d6 or acid spit d4. Territorial, though they retreat if hit with fire._
+- _Rusted Grate: Leads straight up to Room 1._
 
-**5. The Warm Furnace**_Stifling heat and the sweet smell of burnt sugar. Orange coals still glow inside the cracked brick belly._
+**5. The Warm Furnace.** Stifling heat fills the room with the sweet smell of burnt sugar as orange coals glow inside the cracked brick belly. **The Broodmother** curls around the warm grate in the dark, guarding a **Glowing Egg Clutch** tucked inside a dry alcove. A **Charred Leather Pack** sits abandoned near the ash tunnel to Room 6.
 
-- **The Broodmother** (_14 HP, armor 2, heavy shears d8; ignores intruders unless they step near the eggs_) curled around the warm grate, clicking slowly in the dark.
-- **Glowing Egg Clutch** (_8 pale eggs, warm to the touch_) tucked inside a dry alcove beneath the furnace.
-  - An alchemist in town will pay 40 silver per intact egg, though each one cracks if dropped or soaked in cold water.
-- **Charred Leather Pack** sitting near the ash tunnel to Room 6.
-  - Contains a **Tin Whistle** (_shrill pitch that briefly stuns beetles within 5 m for one round_) and a soggy map of the quarry tunnels.
+- _The Broodmother: 14 HP, armor 2, heavy shears d8. Ignores intruders unless they step near the eggs._
+- _Glowing Egg Clutch: 8 pale eggs, warm to the touch. An alchemist in town will pay 40 silver per intact egg, though each one cracks if dropped or soaked in cold water._
+- _Charred Leather Pack: Holds a Tin Whistle (shrill pitch that briefly stuns beetles within 5 m for one round) and a soggy map of the quarry tunnels._
 
-**6. The Quarry Sluice**_Cold waist deep water rushing in from the flooded quarry outside. Faint clicking echoes off the wet bricks._
+**6. The Quarry Sluice.** Cold waist deep water rushes in from the flooded quarry outside while faint clicking echoes off the wet bricks. A **Brick Archway** leads straight into Room 4, and a **Cramped Ash Tunnel** cuts through the north wall toward Room 5. Overhead, a **Jagged Hole in the Ceiling** sits chewed right through the mortar.
 
-- **Brick Archway** leading straight into Room 4, half blocked by floating timber beams.
-  - Pushing the logs aside takes 5 minutes and makes loud splashing noises.
-- **Cramped Ash Tunnel** cut through the north wall toward Room 5, just wide enough to crawl through single file.
-  - Warm air and faint orange light leak out from the far end.
-- **Jagged Hole in the Ceiling** about 3 m up, chewed right through the mortar.
-  - Leads straight up behind the filing cabinet in Room 3 if someone climbs or uses a rope.
+- _Brick Archway: Half blocked by floating timber beams. Pushing the logs aside takes 5 minutes and makes loud splashing noises._
+- _Cramped Ash Tunnel: Just wide enough to crawl through single file. Warm air and faint orange light leak out from the far end._
+- _Jagged Hole in the Ceiling: About 3 m up. Leads straight up behind the filing cabinet in Room 3 if someone climbs or uses a rope._
 
 ## Further Reading
 
