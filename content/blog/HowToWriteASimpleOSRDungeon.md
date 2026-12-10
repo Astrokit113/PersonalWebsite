@@ -161,7 +161,7 @@ If you've made it this far, you're awesome and basically ready to write. My last
 
 ## Example: The Sunken Bell Foundry
 
-_A 6 room starter adventure example_
+*A 6 room starter adventure example*
 
 ### The Pitch
 
@@ -199,21 +199,21 @@ The roof caved in last month, leaving a massive bronze bell dangling from a wood
 
 ### 1d6 Rumors
 
-1. "The foundry bell is solid bronze and weighs as much as a cart, so nobody can carry it alone." _(True)_
-2. "The Tin Teeth locked their silver paybox inside the foreman office." _(False: the office holds a tied up rival scout named Lira who knows a back tunnel to the furnace)_
-3. "The beetles hate loud ringing noises and scatter if you hit the bell." _(Half True: ringing the bell sends them into a blind rage and makes them charge straight at the sound)_
-4. "There is a rusted grate in the loading yard that drops straight into the smelting pit." _(True)_
-5. "The rainwater in the quarry turns to acid when it mixes with the old foundry ash." _(Half True: the water is safe, though the beetles spit real acid when cornered)_
-6. "Bram owes bad money in town and will pay extra if someone clears his escape route." _(True)_
+1. "The foundry bell is solid bronze and weighs as much as a cart, so nobody can carry it alone." *(True)*
+2. "The Tin Teeth locked their silver paybox inside the foreman office." *(False: the office holds a tied up rival scout named Lira who knows a back tunnel to the furnace)*
+3. "The beetles hate loud ringing noises and scatter if you hit the bell." *(Half True: ringing the bell sends them into a blind rage and makes them charge straight at the sound)*
+4. "There is a rusted grate in the loading yard that drops straight into the smelting pit." *(True)*
+5. "The rainwater in the quarry turns to acid when it mixes with the old foundry ash." *(Half True: the water is safe, though the beetles spit real acid when cornered)*
+6. "Bram owes bad money in town and will pay extra if someone clears the lower stairs for him." *(True)*
 
 ### Node Map (6 Rooms)
 
-- **1. The Muddy Loading Yard** _(Entrance A: broken wagon gate)_. Connects to Room 2 via warped double doors, and to Room 4 through a rusted floor grate dropping 4 m down.
-- **2. The Upper Catwalk** _(Tin Teeth camp)_. Connects to Room 1 via the double doors, Room 3 across a narrow iron walkway, and Room 4 down a winch chain hanging over the pit.
-- **3. The Foreman Office** _(Locked side room)_. Connects to Room 2 via the iron walkway, and to Room 6 through a hidden beetle tunnel behind the metal cabinet.
-- **4. The Smelting Pit** _(Central room with the bell)_. Connects to Room 1 through the ceiling grate, Room 2 via the winch chain, Room 5 down wide stone stairs, and Room 6 through a low brick arch.
-- **5. The Warm Furnace** _(Beetle nest)_. Connects to Room 4 up the stone stairs, and to Room 6 through a cramped ash tunnel.
-- **6. The Quarry Sluice** _(Entrance B: flooded drainage tunnel)_. Connects to Room 4 via the brick arch, Room 5 through the ash tunnel, and Room 3 up the hidden beetle tunnel in the ceiling.
+- **1. The Muddy Loading Yard** *(Entrance A: broken wagon gate)*. Connects to Room 2 via warped double doors, and to Room 4 through a rusted floor grate dropping 4 m down.
+- **2. The Upper Catwalk** *(Tin Teeth camp)*. Connects to Room 1 via the double doors, Room 3 across a narrow iron walkway, and Room 4 down a frayed hoist rope hanging over the pit.
+- **3. The Foreman Office** *(Locked side room)*. Connects to Room 2 via the iron walkway, and to Room 6 through a hidden beetle tunnel behind the metal cabinet.
+- **4. The Smelting Pit** *(Central room with the bell)*. Connects to Room 1 through the ceiling grate, Room 2 via the hoist rope, Room 5 down wide stone stairs, and Room 6 through a low brick arch.
+- **5. The Warm Furnace** *(Beetle nest)*. Connects to Room 4 up the stone stairs, and to Room 6 through a cramped ash tunnel.
+- **6. The Quarry Sluice** *(Entrance B: flooded drainage tunnel)*. Connects to Room 4 via the brick arch, Room 5 through the ash tunnel, and Room 3 up the hidden beetle tunnel in the ceiling.
 
 ### 1d6 Random Encounters
 
@@ -239,50 +239,50 @@ Advance by 1 step whenever the party rests inside the foundry or sets off a majo
 
 #### 1. The Muddy Loading Yard
 
-_(Empty room, telegraphs both factions.)_ Rotting wagon wheels sit stuck in ankle deep mud, smelling of wet iron and burnt sugar. **Chalk Marks** cover the warped double doors to Room 2. A **Dead Pack Mule** slumps near the east wall, while a **Rusted Floor Grate** hides under wet planks near the center.
+*(Empty room, telegraphs both factions.)* Rotting wagon wheels sit stuck in ankle deep mud, smelling of wet iron and burnt sugar. **Chalk Marks** cover the warped double doors to Room 2. A **Dead Pack Mule** slumps near the east wall, while a **Rusted Floor Grate** hides under wet planks near the center.
 
-- _Chalk Marks: Crude Tin Teeth warning signs showing a jagged bug and an arrow pointing down._
-- _Dead Pack Mule: Acid burns run along its ribs with chewed saddlebags. A tin bottle cap sits in the mud beside a dropped iron crowbar._
-- _Rusted Floor Grate: Prying it open gives a clear 4 m drop down onto the dry ledge in Room 4._
+- ***Chalk Marks:*** *Crude Tin Teeth warning signs showing a jagged bug and an arrow pointing down.*
+- ***Dead Pack Mule:*** *Acid burns run along its ribs with chewed saddlebags. A tin bottle cap sits in the mud beside a dropped iron crowbar.*
+- ***Rusted Floor Grate:*** *Prying it open gives a clear 4 m drop down onto the dry ledge in Room 4.*
 
 #### 2. The Upper Catwalk
 
-Wet iron grating hangs 4 m above the pit, smelling like cheap tobacco and lamp oil. **Bram and two Tin Teeth scrappers** huddle behind stacked planks watching the stairs below. An **Iron Winch** sits bolted to the railing, and a **Keg of Lamp Oil** is wedged against the back wall.
+Wet iron grating hangs 4 m above the pit, smelling like cheap tobacco and lamp oil. **Bram, Taro, and one other Tin Teeth scrapper** huddle behind stacked planks watching the stairs below. An **Iron Winch** sits bolted to the railing, and a **Keg of Lamp Oil** is wedged against the back wall.
 
-- _Bram and two Tin Teeth scrappers: 4 HP, crowbar d6. Nervous and quick to surrender if hurt. Bram keeps a brass key to Room 3 in his coat pocket and he'll trade it for help moving the bell._
-- _Iron Winch: Thick chain drops down to the bell in Room 4. Pulling the rusted brake lever drops the bell straight into the pit, smashing anything under it and waking every beetle in Room 5._
-- _Keg of Lamp Oil: 15 kg with a wooden tap leaking slowly onto the planks._
+- ***Bram, Taro, and one other Tin Teeth scrapper:*** *4 HP, crowbar d6. Nervous and quick to surrender if hurt. Bram keeps a brass key to Room 3 in his coat pocket and he'll trade it for help moving the bell. Taro is fed up and secretly eager to sell Bram out for a safe cut.*
+- ***Iron Winch:*** *A thick, frayed hoist rope drops down to the bell in Room 4. Pulling the rusted brake lever drops the bell straight into the pit, smashing anything under it and waking every beetle in Room 5.*
+- ***Keg of Lamp Oil:*** *15 kg with a wooden tap leaking slowly onto the planks.*
 
 #### 3. The Foreman Office
 
 The air smells of mildew and wet paper as rainwater drips through a cracked skylight onto a rusted desk. **Lira** sits tied to a broken wooden chair in the middle of the floor. A **Locked Iron Filing Cabinet** is pushed hard against the south wall.
 
-- _Lira: 4 HP, unarmed. Sharp eyed rival scout caught by Bram yesterday and desperate to get out. If freed, she points out the hidden tunnel behind the cabinet and shares that the beetles hate shrill whistles._
-- _Locked Iron Filing Cabinet: The drawers only hold soggy payroll sheets. Sliding the cabinet aside uncovers a cramped beetle tunnel dropping down into Room 6._
+- ***Lira:*** *4 HP, unarmed. Sharp eyed rival scout caught by Bram yesterday and desperate to get out. If freed, she points out the hidden tunnel behind the cabinet and shares that the beetles hate shrill whistles.*
+- ***Locked Iron Filing Cabinet:*** *The drawers only hold soggy payroll sheets. Sliding the cabinet aside uncovers a cramped beetle tunnel dropping down into Room 6.*
 
 #### 4. The Smelting Pit
 
 Ankle deep cold rainwater pools under loud dripping from the broken roof, while faint clicks echo up the stairs from Room 5. An **Unfinished Bronze Bell** hangs 2 m off the floor from a frayed hoist rope. **Two Ash Beetles** scrape dead moss off the cold stone walls beneath a **Rusted Grate** set into the ceiling above the dry ledge.
 
-- _Unfinished Bronze Bell: 120 kg, worth 400 silver intact or 150 silver cut into chunks. Striking it sends a booming chime through the foundry, drawing every beetle straight to this room._
-- _Two Ash Beetles: 6 HP, armor 1, bite d6 or acid spit d4. Territorial, though they retreat if hit with fire._
-- _Rusted Grate: Leads straight up to Room 1._
+- ***Unfinished Bronze Bell:*** *120 kg, worth 400 silver intact or 150 silver cut into chunks. Striking it sends a booming chime through the foundry, drawing every beetle straight to this room.*
+- ***Two Ash Beetles:*** *6 HP, armor 1, bite d6 or acid spit d4. Territorial, though they retreat if hit with fire.*
+- ***Rusted Grate:*** *Leads straight up to Room 1.*
 
 #### 5. The Warm Furnace
 
 Stifling heat fills the room with the sweet smell of burnt sugar as orange coals glow inside the cracked brick belly. **The Broodmother** curls around the warm grate in the dark, guarding a **Glowing Egg Clutch** tucked inside a dry alcove. A **Charred Leather Pack** sits abandoned near the ash tunnel to Room 6.
 
-- _The Broodmother: 14 HP, armor 2, heavy shears d8. Ignores intruders unless they step near the eggs._
-- _Glowing Egg Clutch: 8 pale eggs, warm to the touch. An alchemist in town will pay 40 silver per intact egg, though each one cracks if dropped or soaked in cold water._
-- _Charred Leather Pack: Holds a Tin Whistle (shrill pitch that briefly stuns beetles within 5 m for one round) and a soggy map of the quarry tunnels._
+- ***The Broodmother:*** *14 HP, armor 2, heavy shears d8. Ignores intruders unless they step near the eggs.*
+- ***Glowing Egg Clutch:*** *8 pale eggs, warm to the touch. An alchemist in town will pay 40 silver per intact egg, though each one cracks if dropped or soaked in cold water.*
+- ***Charred Leather Pack:*** *Holds a Tin Whistle (shrill pitch that briefly stuns beetles within 5 m for one round) and a soggy map of the quarry tunnels.*
 
 #### 6. The Quarry Sluice
 
 Cold waist deep water rushes in from the flooded quarry outside while faint clicking echoes off the wet bricks. A **Brick Archway** leads straight into Room 4, and a **Cramped Ash Tunnel** cuts through the north wall toward Room 5. Overhead, a **Jagged Hole in the Ceiling** sits chewed right through the mortar.
 
-- _Brick Archway: Half blocked by floating timber beams. Pushing the logs aside takes 5 minutes and makes loud splashing noises._
-- _Cramped Ash Tunnel: Just wide enough to crawl through single file. Warm air and faint orange light leak out from the far end._
-- _Jagged Hole in the Ceiling: About 3 m up. Leads straight up behind the filing cabinet in Room 3 if someone climbs or uses a rope._
+- ***Brick Archway:*** *Half blocked by floating timber beams. Pushing the logs aside takes 5 minutes and makes loud splashing noises.*
+- ***Cramped Ash Tunnel:*** *Just wide enough to crawl through single file. Warm air and faint orange light leak out from the far end.*
+- ***Jagged Hole in the Ceiling:*** *About 3 m up. Leads straight up behind the filing cabinet in Room 3 if someone climbs or uses a rope.*
 
 ## Further Reading
 
