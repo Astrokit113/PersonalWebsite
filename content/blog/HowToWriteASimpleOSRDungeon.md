@@ -237,36 +237,48 @@ Advance by 1 step whenever the party rests inside the foundry or sets off a majo
 
 ### Keyed Rooms
 
-**1. The Muddy Loading Yard** (Empty room, telegraphs both factions). Rotting wagon wheels sit stuck in ankle deep mud, smelling of wet iron and burnt sugar. **Chalk Marks** cover the warped double doors to Room 2. A **Dead Pack Mule** slumps near the east wall, while a **Rusted Floor Grate** hides under wet planks near the center.
+#### 1. The Muddy Loading Yard
+
+_(Empty room, telegraphs both factions.)_ Rotting wagon wheels sit stuck in ankle deep mud, smelling of wet iron and burnt sugar. **Chalk Marks** cover the warped double doors to Room 2. A **Dead Pack Mule** slumps near the east wall, while a **Rusted Floor Grate** hides under wet planks near the center.
 
 - _Chalk Marks: Crude Tin Teeth warning signs showing a jagged bug and an arrow pointing down._
 - _Dead Pack Mule: Acid burns run along its ribs with chewed saddlebags. A tin bottle cap sits in the mud beside a dropped iron crowbar._
 - _Rusted Floor Grate: Prying it open gives a clear 4 m drop down onto the dry ledge in Room 4._
 
-**2. The Upper Catwalk.** Wet iron grating hangs 4 m above the pit, smelling like cheap tobacco and lamp oil. **Bram and two Tin Teeth scrappers** huddle behind stacked planks watching the stairs below. An **Iron Winch** sits bolted to the railing, and a **Keg of Lamp Oil** is wedged against the back wall.
+#### 2. The Upper Catwalk
+
+Wet iron grating hangs 4 m above the pit, smelling like cheap tobacco and lamp oil. **Bram and two Tin Teeth scrappers** huddle behind stacked planks watching the stairs below. An **Iron Winch** sits bolted to the railing, and a **Keg of Lamp Oil** is wedged against the back wall.
 
 - _Bram and two Tin Teeth scrappers: 4 HP, crowbar d6. Nervous and quick to surrender if hurt. Bram keeps a brass key to Room 3 in his coat pocket and he'll trade it for help moving the bell._
 - _Iron Winch: Thick chain drops down to the bell in Room 4. Pulling the rusted brake lever drops the bell straight into the pit, smashing anything under it and waking every beetle in Room 5._
 - _Keg of Lamp Oil: 15 kg with a wooden tap leaking slowly onto the planks._
 
-**3. The Foreman Office.** The air smells of mildew and wet paper as rainwater drips through a cracked skylight onto a rusted desk. **Lira** sits tied to a broken wooden chair in the middle of the floor. A **Locked Iron Filing Cabinet** is pushed hard against the south wall.
+#### 3. The Foreman Office
+
+The air smells of mildew and wet paper as rainwater drips through a cracked skylight onto a rusted desk. **Lira** sits tied to a broken wooden chair in the middle of the floor. A **Locked Iron Filing Cabinet** is pushed hard against the south wall.
 
 - _Lira: 4 HP, unarmed. Sharp eyed rival scout caught by Bram yesterday and desperate to get out. If freed, she points out the hidden tunnel behind the cabinet and shares that the beetles hate shrill whistles._
 - _Locked Iron Filing Cabinet: The drawers only hold soggy payroll sheets. Sliding the cabinet aside uncovers a cramped beetle tunnel dropping down into Room 6._
 
-**4. The Smelting Pit.** Ankle deep cold rainwater pools under loud dripping from the broken roof, while faint clicks echo up the stairs from Room 5. An **Unfinished Bronze Bell** hangs 2 m off the floor from a frayed hoist rope. **Two Ash Beetles** scrape dead moss off the cold stone walls beneath a **Rusted Grate** set into the ceiling above the dry ledge.
+#### 4. The Smelting Pit
+
+Ankle deep cold rainwater pools under loud dripping from the broken roof, while faint clicks echo up the stairs from Room 5. An **Unfinished Bronze Bell** hangs 2 m off the floor from a frayed hoist rope. **Two Ash Beetles** scrape dead moss off the cold stone walls beneath a **Rusted Grate** set into the ceiling above the dry ledge.
 
 - _Unfinished Bronze Bell: 120 kg, worth 400 silver intact or 150 silver cut into chunks. Striking it sends a booming chime through the foundry, drawing every beetle straight to this room._
 - _Two Ash Beetles: 6 HP, armor 1, bite d6 or acid spit d4. Territorial, though they retreat if hit with fire._
 - _Rusted Grate: Leads straight up to Room 1._
 
-**5. The Warm Furnace.** Stifling heat fills the room with the sweet smell of burnt sugar as orange coals glow inside the cracked brick belly. **The Broodmother** curls around the warm grate in the dark, guarding a **Glowing Egg Clutch** tucked inside a dry alcove. A **Charred Leather Pack** sits abandoned near the ash tunnel to Room 6.
+#### 5. The Warm Furnace
+
+Stifling heat fills the room with the sweet smell of burnt sugar as orange coals glow inside the cracked brick belly. **The Broodmother** curls around the warm grate in the dark, guarding a **Glowing Egg Clutch** tucked inside a dry alcove. A **Charred Leather Pack** sits abandoned near the ash tunnel to Room 6.
 
 - _The Broodmother: 14 HP, armor 2, heavy shears d8. Ignores intruders unless they step near the eggs._
 - _Glowing Egg Clutch: 8 pale eggs, warm to the touch. An alchemist in town will pay 40 silver per intact egg, though each one cracks if dropped or soaked in cold water._
 - _Charred Leather Pack: Holds a Tin Whistle (shrill pitch that briefly stuns beetles within 5 m for one round) and a soggy map of the quarry tunnels._
 
-**6. The Quarry Sluice.** Cold waist deep water rushes in from the flooded quarry outside while faint clicking echoes off the wet bricks. A **Brick Archway** leads straight into Room 4, and a **Cramped Ash Tunnel** cuts through the north wall toward Room 5. Overhead, a **Jagged Hole in the Ceiling** sits chewed right through the mortar.
+#### 6. The Quarry Sluice
+
+Cold waist deep water rushes in from the flooded quarry outside while faint clicking echoes off the wet bricks. A **Brick Archway** leads straight into Room 4, and a **Cramped Ash Tunnel** cuts through the north wall toward Room 5. Overhead, a **Jagged Hole in the Ceiling** sits chewed right through the mortar.
 
 - _Brick Archway: Half blocked by floating timber beams. Pushing the logs aside takes 5 minutes and makes loud splashing noises._
 - _Cramped Ash Tunnel: Just wide enough to crawl through single file. Warm air and faint orange light leak out from the far end._
