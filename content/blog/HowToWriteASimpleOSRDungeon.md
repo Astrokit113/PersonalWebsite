@@ -1,7 +1,7 @@
 ---
 layout: article_1.njk
 title: B2B: How 2 write a simple OSR dungeon
-date: 2026-12-08T14:30:00+07:00
+date: 2026-12-10T20:30:00+07:00
 tags:
   - post
   - ttrpg
