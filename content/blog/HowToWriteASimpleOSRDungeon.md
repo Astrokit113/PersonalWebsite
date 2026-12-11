@@ -53,7 +53,7 @@ Factions do a lot of heavy lifting at the table too:
 - **Easy GM improv:** When players do something unhinged (like burning down Room 3), the GM doesn't have to panic. They just check each faction's goal and ask, _"Does this help or hurt what they want?"_
 - **A lived in dungeon:** Even a tiny 6 room tomb feels ten times bigger when it has politics and turf lines playing out between rooms.
 
-So how do you actually write one? For a starter dungeon, cap it at **2 factions** with competing, interlocking goals (they either want the same thing, or one holds the exact thing the other needs). Then use this quick 4 line format to nail their identity:
+So how do you actually write one? For a starter dungeon, cap it at **2 factions** with competing, interlocking goals (they either want the same thing, or one holds the exact thing the other needs). Also, quick heads up... a faction doesn't need to be some massive gang or crime syndicate. If you're writing a tiny starter dungeon, inventing whole rival guilds can feel way too big or ambitious. A "faction" can literally just be two individual NPCs with clashing motives (like a paranoid hermit hiding from a lost tax collector). As long as they stand for different things and want conflicting outcomes, they still work as factions... no matter how small the group is. Then use this quick 4 line format to nail their identity:
 
 - **Want:** What they're actively trying to achieve _immediately_.
 - **Have:** Their leverage (numbers, a key, or a secret shortcut).
@@ -161,7 +161,7 @@ If you've made it this far, you're awesome and basically ready to write. My last
 
 ## Example: The Sunken Bell Foundry
 
-*A 6 room starter adventure example*
+*An 8 room starter adventure example*
 
 ### The Pitch
 
@@ -202,26 +202,28 @@ The roof caved in last month, leaving a massive bronze bell dangling from a wood
 1. "The foundry bell is solid bronze and weighs as much as a cart, so nobody can carry it alone." *(True)*
 2. "The Tin Teeth locked their silver paybox inside the foreman office." *(False: the office holds a tied up rival scout named Lira who knows a back tunnel to the furnace)*
 3. "The beetles hate loud ringing noises and scatter if you hit the bell." *(Half True: ringing the bell sends them into a blind rage and makes them charge straight at the sound)*
-4. "There is a rusted grate in the loading yard that drops straight into the smelting pit." *(True)*
+4. "There's a rusted grate in the loading yard that drops straight into the smelting pit." *(True)*
 5. "The rainwater in the quarry turns to acid when it mixes with the old foundry ash." *(Half True: the water is safe, though the beetles spit real acid when cornered)*
 6. "Bram owes bad money in town and will pay extra if someone clears the lower stairs for him." *(True)*
 
-### Node Map (6 Rooms)
+### Node Map (8 Rooms)
 
-- **1. The Muddy Loading Yard** *(Entrance A: broken wagon gate)*. Connects to Room 2 via warped double doors, and to Room 4 through a rusted floor grate dropping 4 m down.
-- **2. The Upper Catwalk** *(Tin Teeth camp)*. Connects to Room 1 via the double doors, Room 3 across a narrow iron walkway, and Room 4 down a frayed hoist rope hanging over the pit.
-- **3. The Foreman Office** *(Locked side room)*. Connects to Room 2 via the iron walkway, and to Room 6 through a hidden beetle tunnel behind the metal cabinet.
-- **4. The Smelting Pit** *(Central room with the bell)*. Connects to Room 1 through the ceiling grate, Room 2 via the hoist rope, Room 5 down wide stone stairs, and Room 6 through a low brick arch.
-- **5. The Warm Furnace** *(Beetle nest)*. Connects to Room 4 up the stone stairs, and to Room 6 through a cramped ash tunnel.
+- **1. The Muddy Loading Yard** *(Entrance A: broken wagon gate)*. Connects to Room 2 via warped double doors, Room 7 via a sagging plank door, and Room 4 through a rusted floor grate dropping 4 m down.
+- **2. The Upper Catwalk** *(Tin Teeth camp)*. Connects to Room 1 via the double doors, Room 3 across a narrow iron walkway, Room 7 across a creaky timber bridge, and Room 4 down a frayed hoist rope hanging over the pit.
+- **3. The Foreman Office** *(Locked side room)*. Connects to Room 2 via the iron walkway, and to Room 6 down a hidden beetle tunnel behind the metal cabinet.
+- **4. The Smelting Pit** *(Central room with the bell)*. Connects to Room 1 through the ceiling grate, Room 2 via the hoist rope, Room 5 down wide stone stairs, Room 6 through a low brick arch, and Room 8 through a heavy iron coal door.
+- **5. The Warm Furnace** *(Beetle nest)*. Connects to Room 4 up the stone stairs, Room 6 through a cramped ash tunnel, and Room 8 via a cracked brick vent *(too narrow to crawl through, useful for spying or tossing oil)*.
 - **6. The Quarry Sluice** *(Entrance B: flooded drainage tunnel)*. Connects to Room 4 via the brick arch, Room 5 through the ash tunnel, and Room 3 up the hidden beetle tunnel in the ceiling.
+- **7. The Bellows Loft** *(Upper machinery room)*. Connects to Room 1 via the sagging plank door, Room 2 across the creaky timber bridge, and Room 8 down a rusted coal chute dropping 4 m.
+- **8. The Coal Cellar** *(Dry lower storage)*. Connects to Room 7 via the coal chute from the ceiling, Room 4 through the heavy iron coal door, and Room 5 via the cracked brick vent.
 
 ### 1d6 Random Encounters
 
 Roll every 20 minutes or whenever the party makes loud noise.
 
-1. Two Tin Teeth scrappers creeping along the rafters with an oil bucket, arguing about burning the nest out.
+1. Taro and another Tin Teeth scrapper creeping near the timber bridge in Room 7 with an oil bucket, arguing quietly about burning the nest out.
 2. A single Ash Beetle dragging a chewed leather boot back toward Room 5. It ignores anyone who stands still.
-3. Rain pounds harder on the collapsed roof. Standing water in Rooms 4 and 6 rises by 20 cm.
+3. Rain pounds harder on the collapsed roof. Standing water in Rooms 4 and 6 rises by 20 cm *(Room 8 stays dry on top of its coal mounds)*.
 4. Bram leans over the catwalk railing and yells down, offering 30 silver to whoever clears the stairs.
 5. Wet shells scrape inside the masonry. A loose brick drops from the ceiling near the party.
 6. Three hungry beetles chewing on a timber support beam. If startled, they spit acid at the brightest light source.
@@ -230,16 +232,16 @@ Roll every 20 minutes or whenever the party makes loud noise.
 
 Advance by 1 step whenever the party rests inside the foundry or sets off a major alarm.
 
-1. Water reaches knee height in Room 4. Beetles grow restless and begin patrolling Room 6.
-2. Bram loses his nerve and dumps burning lamp oil into Room 4. Thick black smoke fills the upper rooms.
+1. Water reaches knee height in Room 4. Beetles grow restless and begin patrolling Rooms 6 and 8.
+2. Bram loses his nerve and dumps burning lamp oil into Room 4. Thick black smoke fills the upper level.
 3. The fire snaps the frayed hoist rope. The bell drops into the mud with a loud gong, waking the entire colony.
-4. The lower floor floods completely. Beetles swarm onto the catwalk while the Tin Teeth bolt for the wagon gate with whatever they can grab.
+4. The lower floor floods completely. Beetles swarm onto the catwalk and loft while the Tin Teeth bolt for the wagon gate with whatever they can grab.
 
 ### Keyed Rooms
 
 #### 1. The Muddy Loading Yard
 
-*(Empty room, telegraphs both factions.)* Rotting wagon wheels sit stuck in ankle deep mud, smelling of wet iron and burnt sugar. **Chalk Marks** cover the warped double doors to Room 2. A **Dead Pack Mule** slumps near the east wall, while a **Rusted Floor Grate** hides under wet planks near the center.
+*(Empty room, telegraphs both factions.)* Rotting wagon wheels sit stuck in ankle deep mud, smelling of wet iron and burnt sugar. **Chalk Marks** cover the warped double doors to Room 2, while a sagging plank door leads into Room 7. A **Dead Pack Mule** slumps near the east wall, and a **Rusted Floor Grate** hides under wet planks near the center.
 
 - ***Chalk Marks:*** *Crude Tin Teeth warning signs showing a jagged bug and an arrow pointing down.*
 - ***Dead Pack Mule:*** *Acid burns run along its ribs with chewed saddlebags. A tin bottle cap sits in the mud beside a dropped iron crowbar.*
@@ -247,9 +249,9 @@ Advance by 1 step whenever the party rests inside the foundry or sets off a majo
 
 #### 2. The Upper Catwalk
 
-Wet iron grating hangs 4 m above the pit, smelling like cheap tobacco and lamp oil. **Bram, Taro, and one other Tin Teeth scrapper** huddle behind stacked planks watching the stairs below. An **Iron Winch** sits bolted to the railing, and a **Keg of Lamp Oil** is wedged against the back wall.
+Wet iron grating hangs 4 m above the pit, smelling like cheap tobacco and lamp oil. **Bram and two Tin Teeth scrappers (including Taro)** huddle behind stacked planks watching the stairs below. An **Iron Winch** sits bolted to the railing, and a **Keg of Lamp Oil** is wedged against the back wall.
 
-- ***Bram, Taro, and one other Tin Teeth scrapper:*** *4 HP, crowbar d6. Nervous and quick to surrender if hurt. Bram keeps a brass key to Room 3 in his coat pocket and he'll trade it for help moving the bell. Taro is fed up and secretly eager to sell Bram out for a safe cut.*
+- ***Bram and two Tin Teeth scrappers (including Taro):*** *4 HP, crowbar d6. Nervous and quick to surrender if hurt. Bram keeps a brass key to Room 3 in his coat pocket and he'll trade it for help moving the bell. Taro is fed up and secretly eager to sell Bram out for a safe cut.*
 - ***Iron Winch:*** *A thick, frayed hoist rope drops down to the bell in Room 4. Pulling the rusted brake lever drops the bell straight into the pit, smashing anything under it and waking every beetle in Room 5.*
 - ***Keg of Lamp Oil:*** *15 kg with a wooden tap leaking slowly onto the planks.*
 
@@ -258,7 +260,7 @@ Wet iron grating hangs 4 m above the pit, smelling like cheap tobacco and lamp o
 The air smells of mildew and wet paper as rainwater drips through a cracked skylight onto a rusted desk. **Lira** sits tied to a broken wooden chair in the middle of the floor. A **Locked Iron Filing Cabinet** is pushed hard against the south wall.
 
 - ***Lira:*** *4 HP, unarmed. Sharp eyed rival scout caught by Bram yesterday and desperate to get out. If freed, she points out the hidden tunnel behind the cabinet and shares that the beetles hate shrill whistles.*
-- ***Locked Iron Filing Cabinet:*** *The drawers only hold soggy payroll sheets. Sliding the cabinet aside uncovers a cramped beetle tunnel dropping down into Room 6.*
+- ***Locked Iron Filing Cabinet:*** *The drawers only hold soggy payroll sheets. Sliding the cabinet aside uncovers a cramped beetle tunnel dropping 3 m down into Room 6.*
 
 #### 4. The Smelting Pit
 
@@ -283,6 +285,32 @@ Cold waist deep water rushes in from the flooded quarry outside while faint clic
 - ***Brick Archway:*** *Half blocked by floating timber beams. Pushing the logs aside takes 5 minutes and makes loud splashing noises.*
 - ***Cramped Ash Tunnel:*** *Just wide enough to crawl through single file. Warm air and faint orange light leak out from the far end.*
 - ***Jagged Hole in the Ceiling:*** *About 3 m up. Leads straight up behind the filing cabinet in Room 3 if someone climbs or uses a rope.*
+
+#### 7. The Bellows Loft
+
+*(Empty room with a big interactive toy.)* Dust hangs thick in the rafters, smelling of dry leather and coal soot. A **Giant Leather Bellows** sits hooked to an iron air pipe running down toward Room 5. A **Creaky Timber Bridge** crosses the rafters to Room 2, while a **Rusted Coal Chute** gapes open in the corner floor.
+
+- ***Giant Leather Bellows:*** *Pumping the heavy handle blasts fresh air straight into the furnace in Room 5. The coals flare into roaring flames for one round, scaring the beetles back and igniting any spilled oil down below.*
+- ***Creaky Timber Bridge:*** *Rotten planks that groan loudly under weight. Anyone hurrying across without testing their footing alerts the Tin Teeth in Room 2.*
+- ***Rusted Coal Chute:*** *A slick metal slide dropping 4 m straight onto the coal pile in Room 8. Easy to slide down, though climbing back up requires a rope.*
+
+#### 8. The Coal Cellar
+
+Dry crunching coal dust covers the floor, keeping the room above the floodwater with a sharp smell of sulfur. An **Injured Ash Beetle** limps around the mounds near a heavy iron door to Room 4. A **Cracked Brick Vent** glows faintly orange on the north wall, sitting right next to a **Bronze Casting Crucible**.
+
+- ***Injured Ash Beetle:*** *3 HP, armor 1, bite d6. One leg is crushed under a fallen beam. It ignores anyone who tosses it food or stays out of its corner.*
+- ***Cracked Brick Vent:*** *Too narrow to crawl through, though it looks straight into Room 5. Players can spy on the Broodmother, blow a whistle through it, or pour lamp oil directly onto the furnace coals.*
+- ***Bronze Casting Crucible:*** *Holds a 30 kg lump of cooled silver bronze slag worth 120 silver. Heavy enough to take two hands, though a clever party can wedge it under a door or drop it on something.*
+
+## Good Dungeon Examples
+
+Remember how I told you to read more dungeons and steal from them? Here are 5 great places to study how actual OSR dungeons look on the page:
+
+- **[Trilemma Adventures](https://trilemma.com/) by Michael Prescott:** Free, system neutral dungeons that fit onto a single illustrated spread. Absolute masterclass in packing huge vibes and tight layout into two pages.
+- **[Appx. N Jam (2025 & 2026)](https://itch.io/jam/appx-n-jam-2026) on itch.io:** Hundreds of tiny 4 page A5 zine dungeons inspired by old pulp fantasy (yes, literally the jam where I placed 67th). Super helpful for seeing what real beginners and indie designers pull off under strict page limits.
+- **[Tomb of the Serpent Kings](https://www.drivethrurpg.com/en/product/252934/tomb-of-the-serpent-kings-deluxe-print-edition) by Skerples:** A free teaching dungeon that includes designer commentary explaining *why* every trap and room exists. Reading it feels like getting a backstage tour of OSR design.
+- **[Prison of the Hated Pretender](https://www.drivethrurpg.com/en/product/333389/prison-of-the-hated-pretender) by Gus L.:** A pay what you want starter dungeon with 10 keyed locations. It's a killer reference for compact room keys and treating monsters like puzzles instead of HP sponges.
+- **[One Page Dungeon Contest/Gamejams](https://www.dungeoncontest.com/):** A massive archive running since 2009 of dungeons crammed onto a single sheet of paper. Pure gold if you want to study table usability and learn how to cut fluff.
 
 ## Further Reading
 
